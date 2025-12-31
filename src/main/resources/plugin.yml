@@ -1,0 +1,5 @@
+main: logger.dumply.Logger
+version: 1.0.0-SNAPSHOT
+name: Logger
+author: DumplyBG
+api-version: 1.13
